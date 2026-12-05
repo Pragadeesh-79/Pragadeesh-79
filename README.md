@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Pragadeesh-79
 - 👀 I’m interested in Problem Solving And Programming
 - 🌱 I’m currently learning Web Development
-- 📫 How to reach me pragadeeshwaran7prakash@gmail.com
+- 📫 How to reach me build@pragadeesh.app
 - 🧑🏻‍💻Programming Aficionado
 - 📌Crafting Innovative Solutions with Code
 - ✌🏼Committed To Clean Code & Continuous Learning
